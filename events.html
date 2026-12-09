@@ -30,6 +30,26 @@
     "@graph": [
       {
         "@type": "Event",
+        "name": "Christmas in the Park",
+        "startDate": "2026-12-12T14:00:00-05:00",
+        "endDate": "2026-12-12T17:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "Roundhouse Park",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Perryville",
+            "addressRegion": "MD",
+            "addressCountry": "US"
+          }
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "Town of Perryville"
+        }
+      },
+      {
+        "@type": "Event",
         "name": "Lathi Soap at Tractor Supply Rising Sun",
         "startDate": "2026-09-12T09:00:00-04:00",
         "endDate": "2026-09-12T14:00:00-04:00",
@@ -108,6 +128,15 @@
 
   <!-- EVENTS_START -->
   <div class="event-list">
+    <article class="event-card">
+      <h2>Christmas in the Park</h2>
+      <p class="event-detail"><span class="event-label">Date:</span> Saturday, December 12, 2026</p>
+      <p class="event-detail"><span class="event-label">Time:</span> 2:00 PM – 5:00 PM</p>
+      <p class="event-detail"><span class="event-label">Location:</span> Roundhouse Park, Perryville, MD</p>
+      <p class="event-detail">Stop by the Lathi Soap booth for handmade Greek olive oil soaps. The vendor market opens at 2 PM, and the Christmas parade starts at 3 PM.</p>
+      <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Roundhouse+Park%2C+Perryville%2C+MD" target="_blank" rel="noopener">Get Directions</a>
+    </article>
+
     <article class="event-card">
       <h2>Delaware VegFest</h2>
       <p class="event-detail"><span class="event-label">Date:</span> September 26, 2026</p>
